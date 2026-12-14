@@ -1,0 +1,43 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Original dataset
+/data/
+
+# Processed dataset and vocabulary
+/results/processed/*
+!/results/processed/preprocess_statistics.json
+
+# Detailed classification predictions
+/results/classification/*_predictions.json
+/results/classification/analysis/*_detailed_predictions.json
+/results/classification/analysis/*_error_examples.json
+
+# Temporary report materials
+/report_materials/
+/submission/
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+
+# Temporary Word files
+~$*.docx
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

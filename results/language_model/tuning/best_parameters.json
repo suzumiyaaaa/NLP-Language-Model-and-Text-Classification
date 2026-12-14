@@ -1,0 +1,20 @@
+{
+  "Unigram": {
+    "model": "Unigram",
+    "k": 1.0,
+    "dev_perplexity": 1174.9496594501254,
+    "dev_cross_entropy_bits": 10.198383230714095,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.06952069999999999
+  },
+  "Bigram": {
+    "model": "Bigram",
+    "k": 0.001,
+    "dev_perplexity": 697.9547349624114,
+    "dev_cross_entropy_bits": 9.446989664944889,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.11025300000000016
+  }
+}

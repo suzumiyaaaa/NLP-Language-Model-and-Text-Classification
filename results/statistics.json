@@ -1,0 +1,88 @@
+{
+  "train": {
+    "samples": 9600,
+    "positive": 4799,
+    "negative": 4801,
+    "positive_rate": 0.4998958333333333,
+    "negative_rate": 0.5001041666666667,
+    "total_characters": 1042820,
+    "min_length": 4,
+    "max_length": 1992,
+    "mean_length": 108.62708333333333,
+    "unique_texts": 8249,
+    "duplicate_samples": 1351,
+    "conflicting_label_texts": 24,
+    "invalid_rows": 0
+  },
+  "dev": {
+    "samples": 1200,
+    "positive": 593,
+    "negative": 607,
+    "positive_rate": 0.49416666666666664,
+    "negative_rate": 0.5058333333333334,
+    "total_characters": 129142,
+    "min_length": 15,
+    "max_length": 924,
+    "mean_length": 107.61833333333334,
+    "unique_texts": 1178,
+    "duplicate_samples": 22,
+    "conflicting_label_texts": 1,
+    "invalid_rows": 0
+  },
+  "test": {
+    "samples": 1200,
+    "positive": 608,
+    "negative": 592,
+    "positive_rate": 0.5066666666666667,
+    "negative_rate": 0.49333333333333335,
+    "total_characters": 128308,
+    "min_length": 18,
+    "max_length": 1992,
+    "mean_length": 106.92333333333333,
+    "unique_texts": 1178,
+    "duplicate_samples": 22,
+    "conflicting_label_texts": 1,
+    "invalid_rows": 0
+  },
+  "overlap": {
+    "train_dev": 335,
+    "train_test": 330,
+    "dev_test": 39,
+    "all_three": 5
+  },
+  "vocabulary": {
+    "total_lines": 35091,
+    "nonempty_words": 35091,
+    "unique_words": 35091,
+    "empty_lines": 0,
+    "duplicate_words": 0,
+    "max_word_length": 24,
+    "word_length_distribution": {
+      "1": 2089,
+      "2": 22314,
+      "3": 5879,
+      "4": 3948,
+      "5": 352,
+      "6": 159,
+      "7": 130,
+      "8": 103,
+      "9": 43,
+      "10": 28,
+      "11": 20,
+      "12": 9,
+      "13": 7,
+      "14": 2,
+      "15": 1,
+      "16": 2,
+      "20": 2,
+      "21": 1,
+      "23": 1,
+      "24": 1
+    }
+  },
+  "total": {
+    "samples": 12000,
+    "positive": 6000,
+    "negative": 6000
+  }
+}

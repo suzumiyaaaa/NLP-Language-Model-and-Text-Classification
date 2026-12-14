@@ -1,0 +1,22 @@
+{
+  "dev": {
+    "total_bigrams": 81918,
+    "seen_bigrams": 61012,
+    "unseen_bigrams": 20906,
+    "seen_bigram_rate": 0.7447935740618667,
+    "unseen_bigram_rate": 0.25520642593813325,
+    "seen_contexts": 79575,
+    "unseen_contexts": 2343,
+    "unseen_context_rate": 0.028601772504211528
+  },
+  "test": {
+    "total_bigrams": 81217,
+    "seen_bigrams": 61713,
+    "unseen_bigrams": 19504,
+    "seen_bigram_rate": 0.759853232697588,
+    "unseen_bigram_rate": 0.24014676730241205,
+    "seen_contexts": 79141,
+    "unseen_contexts": 2076,
+    "unseen_context_rate": 0.025561150990556163
+  }
+}

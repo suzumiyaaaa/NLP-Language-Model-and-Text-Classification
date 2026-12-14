@@ -1,0 +1,60 @@
+{
+  "Unigram": {
+    "model": "Unigram",
+    "baseline_k": 0.1,
+    "best_k": 1.0,
+    "best_dev_perplexity": 1174.9496594501254,
+    "baseline_test": {
+      "documents": 1200,
+      "total_words": 80017,
+      "predicted_tokens": 81217,
+      "unknown_words": 2076,
+      "unknown_rate": 0.02594448679655573,
+      "log_likelihood": -575957.9249985652,
+      "cross_entropy_nats": 7.091593200913174,
+      "cross_entropy_bits": 10.231006342959326,
+      "perplexity": 1201.821018480035
+    },
+    "tuned_test": {
+      "documents": 1200,
+      "total_words": 80017,
+      "predicted_tokens": 81217,
+      "unknown_words": 2076,
+      "unknown_rate": 0.02594448679655573,
+      "log_likelihood": -572393.3829531777,
+      "cross_entropy_nats": 7.047704088468888,
+      "cross_entropy_bits": 10.167687738086936,
+      "perplexity": 1150.214917258189
+    },
+    "ppl_reduction_percent": 4.293992235808394
+  },
+  "Bigram": {
+    "model": "Bigram",
+    "baseline_k": 0.1,
+    "best_k": 0.001,
+    "best_dev_perplexity": 697.9547349624114,
+    "baseline_test": {
+      "documents": 1200,
+      "total_words": 80017,
+      "predicted_tokens": 81217,
+      "unknown_words": 2076,
+      "unknown_rate": 0.02594448679655573,
+      "log_likelihood": -592941.6137051816,
+      "cross_entropy_nats": 7.30070814860413,
+      "cross_entropy_bits": 10.532695440968824,
+      "perplexity": 1481.34857116588
+    },
+    "tuned_test": {
+      "documents": 1200,
+      "total_words": 80017,
+      "predicted_tokens": 81217,
+      "unknown_words": 2076,
+      "unknown_rate": 0.02594448679655573,
+      "log_likelihood": -522313.8930074818,
+      "cross_entropy_nats": 6.431090695389904,
+      "cross_entropy_bits": 9.27810265374617,
+      "perplexity": 620.8507378974593
+    },
+    "ppl_reduction_percent": 58.0888151524779
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "train_vocabulary_size": 35091,
+  "provided_vocabulary_size": 35091,
+  "intersection_size": 35091,
+  "train_only": 0,
+  "provided_only": 0,
+  "identical": true,
+  "jaccard_similarity": 1.0
+}

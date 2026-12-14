@@ -1,0 +1,182 @@
+[
+  {
+    "experiment": "Original-Word",
+    "subset": "Seen",
+    "train_samples": 9600,
+    "test_samples": 331,
+    "samples": 331,
+    "positive_samples": 98,
+    "negative_samples": 233,
+    "predicted_positive": 137,
+    "predicted_negative": 194,
+    "tp": 82,
+    "tn": 178,
+    "fp": 55,
+    "fn": 16,
+    "accuracy": 0.7854984894259819,
+    "precision": 0.5985401459854015,
+    "recall": 0.8367346938775511,
+    "f1": 0.6978723404255318,
+    "specificity": 0.7639484978540773,
+    "confusion_matrix": [
+      [
+        178,
+        55
+      ],
+      [
+        16,
+        82
+      ]
+    ]
+  },
+  {
+    "experiment": "Original-Word",
+    "subset": "Unseen",
+    "train_samples": 9600,
+    "test_samples": 869,
+    "samples": 869,
+    "positive_samples": 510,
+    "negative_samples": 359,
+    "predicted_positive": 481,
+    "predicted_negative": 388,
+    "tp": 433,
+    "tn": 311,
+    "fp": 48,
+    "fn": 77,
+    "accuracy": 0.856156501726122,
+    "precision": 0.9002079002079002,
+    "recall": 0.8490196078431372,
+    "f1": 0.8738647830474268,
+    "specificity": 0.8662952646239555,
+    "confusion_matrix": [
+      [
+        311,
+        48
+      ],
+      [
+        77,
+        433
+      ]
+    ]
+  },
+  {
+    "experiment": "Deduplicated-Word",
+    "subset": "Seen",
+    "train_samples": 8225,
+    "test_samples": 331,
+    "samples": 331,
+    "positive_samples": 98,
+    "negative_samples": 233,
+    "predicted_positive": 154,
+    "predicted_negative": 177,
+    "tp": 77,
+    "tn": 156,
+    "fp": 77,
+    "fn": 21,
+    "accuracy": 0.7039274924471299,
+    "precision": 0.5,
+    "recall": 0.7857142857142857,
+    "f1": 0.6111111111111112,
+    "specificity": 0.6695278969957081,
+    "confusion_matrix": [
+      [
+        156,
+        77
+      ],
+      [
+        21,
+        77
+      ]
+    ]
+  },
+  {
+    "experiment": "Deduplicated-Word",
+    "subset": "Unseen",
+    "train_samples": 8225,
+    "test_samples": 869,
+    "samples": 869,
+    "positive_samples": 510,
+    "negative_samples": 359,
+    "predicted_positive": 472,
+    "predicted_negative": 397,
+    "tp": 420,
+    "tn": 307,
+    "fp": 52,
+    "fn": 90,
+    "accuracy": 0.8365937859608745,
+    "precision": 0.8898305084745762,
+    "recall": 0.8235294117647058,
+    "f1": 0.855397148676171,
+    "specificity": 0.8551532033426184,
+    "confusion_matrix": [
+      [
+        307,
+        52
+      ],
+      [
+        90,
+        420
+      ]
+    ]
+  },
+  {
+    "experiment": "Clean-Word",
+    "subset": "Seen",
+    "train_samples": 7566,
+    "test_samples": 331,
+    "samples": 331,
+    "positive_samples": 98,
+    "negative_samples": 233,
+    "predicted_positive": 181,
+    "predicted_negative": 150,
+    "tp": 59,
+    "tn": 111,
+    "fp": 122,
+    "fn": 39,
+    "accuracy": 0.513595166163142,
+    "precision": 0.3259668508287293,
+    "recall": 0.6020408163265306,
+    "f1": 0.4229390681003584,
+    "specificity": 0.47639484978540775,
+    "confusion_matrix": [
+      [
+        111,
+        122
+      ],
+      [
+        39,
+        59
+      ]
+    ]
+  },
+  {
+    "experiment": "Clean-Word",
+    "subset": "Unseen",
+    "train_samples": 7566,
+    "test_samples": 869,
+    "samples": 869,
+    "positive_samples": 510,
+    "negative_samples": 359,
+    "predicted_positive": 463,
+    "predicted_negative": 406,
+    "tp": 412,
+    "tn": 308,
+    "fp": 51,
+    "fn": 98,
+    "accuracy": 0.8285385500575374,
+    "precision": 0.8898488120950324,
+    "recall": 0.807843137254902,
+    "f1": 0.8468653648509763,
+    "specificity": 0.8579387186629527,
+    "confusion_matrix": [
+      [
+        308,
+        51
+      ],
+      [
+        98,
+        412
+      ]
+    ]
+  }
+]

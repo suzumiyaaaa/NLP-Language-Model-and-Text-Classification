@@ -1,0 +1,11 @@
+{
+  "total_test_samples": 1200,
+  "seen_samples": 331,
+  "unseen_samples": 869,
+  "seen_unique_texts": 330,
+  "seen_positive": 98,
+  "seen_negative": 233,
+  "unseen_positive": 510,
+  "unseen_negative": 359,
+  "seen_rate": 0.2758333333333333
+}

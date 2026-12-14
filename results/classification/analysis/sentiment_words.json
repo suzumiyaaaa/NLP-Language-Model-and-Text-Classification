@@ -1,0 +1,1706 @@
+{
+  "Original-Baseline": {
+    "positive_words": [
+      {
+        "word": "一流",
+        "positive_count": 47,
+        "negative_count": 0,
+        "total_count": 47,
+        "sentiment_score": 3.8435632909882322
+      },
+      {
+        "word": "命运",
+        "positive_count": 39,
+        "negative_count": 0,
+        "total_count": 39,
+        "sentiment_score": 3.6612417341942773
+      },
+      {
+        "word": "回忆",
+        "positive_count": 34,
+        "negative_count": 0,
+        "total_count": 34,
+        "sentiment_score": 3.5277103415697546
+      },
+      {
+        "word": "大方",
+        "positive_count": 32,
+        "negative_count": 0,
+        "total_count": 32,
+        "sentiment_score": 3.4688698415468213
+      },
+      {
+        "word": "数学",
+        "positive_count": 32,
+        "negative_count": 0,
+        "total_count": 32,
+        "sentiment_score": 3.4688698415468213
+      },
+      {
+        "word": "棒",
+        "positive_count": 30,
+        "negative_count": 0,
+        "total_count": 30,
+        "sentiment_score": 3.4063494845654887
+      },
+      {
+        "word": "往往",
+        "positive_count": 25,
+        "negative_count": 0,
+        "total_count": 25,
+        "sentiment_score": 3.2304588181018232
+      },
+      {
+        "word": "羡慕",
+        "positive_count": 25,
+        "negative_count": 0,
+        "total_count": 25,
+        "sentiment_score": 3.2304588181018232
+      },
+      {
+        "word": "回味",
+        "positive_count": 22,
+        "negative_count": 0,
+        "total_count": 22,
+        "sentiment_score": 3.107856496009491
+      },
+      {
+        "word": "物超所值",
+        "positive_count": 22,
+        "negative_count": 0,
+        "total_count": 22,
+        "sentiment_score": 3.107856496009491
+      },
+      {
+        "word": "结局",
+        "positive_count": 67,
+        "negative_count": 2,
+        "total_count": 69,
+        "sentiment_score": 3.0932576965883385
+      },
+      {
+        "word": "成长",
+        "positive_count": 87,
+        "negative_count": 3,
+        "total_count": 90,
+        "sentiment_score": 3.0634047334386594
+      },
+      {
+        "word": "伤感",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 3.0634047334386576
+      },
+      {
+        "word": "功能齐全",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 3.0634047334386576
+      },
+      {
+        "word": "景色",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 3.0634047334386576
+      },
+      {
+        "word": "美",
+        "positive_count": 43,
+        "negative_count": 1,
+        "total_count": 44,
+        "sentiment_score": 3.0634047334386576
+      },
+      {
+        "word": "青春",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 3.0634047334386576
+      },
+      {
+        "word": "人类",
+        "positive_count": 42,
+        "negative_count": 1,
+        "total_count": 43,
+        "sentiment_score": 3.040415215213958
+      },
+      {
+        "word": "价格合理",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 3.016884717803764
+      },
+      {
+        "word": "写意",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 3.016884717803764
+      },
+      {
+        "word": "坚强",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 3.016884717803764
+      },
+      {
+        "word": "外观设计",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 3.016884717803764
+      },
+      {
+        "word": "首选",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 3.016884717803764
+      },
+      {
+        "word": "周到",
+        "positive_count": 61,
+        "negative_count": 2,
+        "total_count": 63,
+        "sentiment_score": 3.000884376457325
+      },
+      {
+        "word": "学校",
+        "positive_count": 35,
+        "negative_count": 1,
+        "total_count": 36,
+        "sentiment_score": 2.862734037976507
+      },
+      {
+        "word": "流畅",
+        "positive_count": 66,
+        "negative_count": 3,
+        "total_count": 69,
+        "sentiment_score": 2.790760538351419
+      },
+      {
+        "word": "超值",
+        "positive_count": 75,
+        "negative_count": 4,
+        "total_count": 79,
+        "sentiment_score": 2.693657707932573
+      },
+      {
+        "word": "很漂亮",
+        "positive_count": 125,
+        "negative_count": 8,
+        "total_count": 133,
+        "sentiment_score": 2.6114196096956013
+      },
+      {
+        "word": "贴纸",
+        "positive_count": 27,
+        "negative_count": 1,
+        "total_count": 28,
+        "sentiment_score": 2.6114196096956004
+      },
+      {
+        "word": "小巧",
+        "positive_count": 67,
+        "negative_count": 4,
+        "total_count": 71,
+        "sentiment_score": 2.582432072822348
+      }
+    ],
+    "negative_words": [
+      {
+        "word": "烂",
+        "positive_count": 0,
+        "negative_count": 40,
+        "total_count": 40,
+        "sentiment_score": -3.7412097866239655
+      },
+      {
+        "word": "旅馆",
+        "positive_count": 0,
+        "negative_count": 37,
+        "total_count": 37,
+        "sentiment_score": -3.665223879646044
+      },
+      {
+        "word": "恶劣",
+        "positive_count": 0,
+        "negative_count": 35,
+        "total_count": 35,
+        "sentiment_score": -3.6111566583757675
+      },
+      {
+        "word": "最差",
+        "positive_count": 2,
+        "negative_count": 102,
+        "total_count": 104,
+        "sentiment_score": -3.563754419481185
+      },
+      {
+        "word": "上当",
+        "positive_count": 1,
+        "negative_count": 61,
+        "total_count": 62,
+        "sentiment_score": -3.461624924404804
+      },
+      {
+        "word": "真不知道",
+        "positive_count": 0,
+        "negative_count": 28,
+        "total_count": 28,
+        "sentiment_score": -3.3949335499061313
+      },
+      {
+        "word": "致电",
+        "positive_count": 0,
+        "negative_count": 27,
+        "total_count": 27,
+        "sentiment_score": -3.359842230094861
+      },
+      {
+        "word": "暖气",
+        "positive_count": 0,
+        "negative_count": 26,
+        "total_count": 26,
+        "sentiment_score": -3.3234745859239876
+      },
+      {
+        "word": "签单",
+        "positive_count": 0,
+        "negative_count": 26,
+        "total_count": 26,
+        "sentiment_score": -3.3234745859239876
+      },
+      {
+        "word": "大失所望",
+        "positive_count": 0,
+        "negative_count": 25,
+        "total_count": 25,
+        "sentiment_score": -3.28573425794114
+      },
+      {
+        "word": "黑店",
+        "positive_count": 0,
+        "negative_count": 24,
+        "total_count": 24,
+        "sentiment_score": -3.2465135447878577
+      },
+      {
+        "word": "于丹",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -3.1186801732779728
+      },
+      {
+        "word": "加收",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -3.1186801732779728
+      },
+      {
+        "word": "排行榜",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -3.1186801732779728
+      },
+      {
+        "word": "收集器",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -3.1186801732779728
+      },
+      {
+        "word": "答",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -3.1186801732779728
+      },
+      {
+        "word": "骗",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -3.1186801732779728
+      },
+      {
+        "word": "丹",
+        "positive_count": 1,
+        "negative_count": 38,
+        "total_count": 39,
+        "sentiment_score": -2.9980521854893585
+      },
+      {
+        "word": "炒作",
+        "positive_count": 1,
+        "negative_count": 37,
+        "total_count": 38,
+        "sentiment_score": -2.9720766990860987
+      },
+      {
+        "word": "很差",
+        "positive_count": 8,
+        "negative_count": 163,
+        "total_count": 171,
+        "sentiment_score": -2.9302795704076363
+      },
+      {
+        "word": "再也不会",
+        "positive_count": 1,
+        "negative_count": 31,
+        "total_count": 32,
+        "sentiment_score": -2.8002264421594383
+      },
+      {
+        "word": "太差",
+        "positive_count": 5,
+        "negative_count": 85,
+        "total_count": 90,
+        "sentiment_score": -2.6902255469451113
+      },
+      {
+        "word": "胡兰成",
+        "positive_count": 1,
+        "negative_count": 26,
+        "total_count": 27,
+        "sentiment_score": -2.630327405364042
+      },
+      {
+        "word": "投诉",
+        "positive_count": 7,
+        "negative_count": 102,
+        "total_count": 109,
+        "sentiment_score": -2.582925166469458
+      },
+      {
+        "word": "极差",
+        "positive_count": 4,
+        "negative_count": 63,
+        "total_count": 67,
+        "sentiment_score": -2.5770828908452277
+      },
+      {
+        "word": "几页",
+        "positive_count": 3,
+        "negative_count": 49,
+        "total_count": 52,
+        "sentiment_score": -2.5533663642279123
+      },
+      {
+        "word": "退",
+        "positive_count": 3,
+        "negative_count": 48,
+        "total_count": 51,
+        "sentiment_score": -2.533163656910393
+      },
+      {
+        "word": "床单",
+        "positive_count": 6,
+        "negative_count": 84,
+        "total_count": 90,
+        "sentiment_score": -2.52437882735466
+      },
+      {
+        "word": "空洞",
+        "positive_count": 1,
+        "negative_count": 23,
+        "total_count": 24,
+        "sentiment_score": -2.5125443697076584
+      },
+      {
+        "word": "严重",
+        "positive_count": 5,
+        "negative_count": 70,
+        "total_count": 75,
+        "sentiment_score": -2.4985581277329185
+      }
+    ]
+  },
+  "Original-Tuned": {
+    "positive_words": [
+      {
+        "word": "一流",
+        "positive_count": 47,
+        "negative_count": 0,
+        "total_count": 47,
+        "sentiment_score": 8.424950304745536
+      },
+      {
+        "word": "命运",
+        "positive_count": 39,
+        "negative_count": 0,
+        "total_count": 39,
+        "sentiment_score": 8.238407983228063
+      },
+      {
+        "word": "回忆",
+        "positive_count": 34,
+        "negative_count": 0,
+        "total_count": 34,
+        "sentiment_score": 8.1012445587286
+      },
+      {
+        "word": "大方",
+        "positive_count": 32,
+        "negative_count": 0,
+        "total_count": 32,
+        "sentiment_score": 8.040638313691268
+      },
+      {
+        "word": "数学",
+        "positive_count": 32,
+        "negative_count": 0,
+        "total_count": 32,
+        "sentiment_score": 8.040638313691268
+      },
+      {
+        "word": "棒",
+        "positive_count": 30,
+        "negative_count": 0,
+        "total_count": 30,
+        "sentiment_score": 7.976120619161772
+      },
+      {
+        "word": "往往",
+        "positive_count": 25,
+        "negative_count": 0,
+        "total_count": 25,
+        "sentiment_score": 7.793865704599025
+      },
+      {
+        "word": "羡慕",
+        "positive_count": 25,
+        "negative_count": 0,
+        "total_count": 25,
+        "sentiment_score": 7.793865704599025
+      },
+      {
+        "word": "回味",
+        "positive_count": 22,
+        "negative_count": 0,
+        "total_count": 22,
+        "sentiment_score": 7.666086855247867
+      },
+      {
+        "word": "物超所值",
+        "positive_count": 22,
+        "negative_count": 0,
+        "total_count": 22,
+        "sentiment_score": 7.666086855247867
+      },
+      {
+        "word": "伤感",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 7.619588474566406
+      },
+      {
+        "word": "功能齐全",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 7.619588474566406
+      },
+      {
+        "word": "景色",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 7.619588474566406
+      },
+      {
+        "word": "青春",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 7.619588474566406
+      },
+      {
+        "word": "价格合理",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 7.570822108305139
+      },
+      {
+        "word": "写意",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 7.570822108305139
+      },
+      {
+        "word": "坚强",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 7.570822108305139
+      },
+      {
+        "word": "外观设计",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 7.570822108305139
+      },
+      {
+        "word": "首选",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 7.570822108305139
+      },
+      {
+        "word": "美",
+        "positive_count": 43,
+        "negative_count": 1,
+        "total_count": 44,
+        "sentiment_score": 3.720902089663884
+      },
+      {
+        "word": "人类",
+        "positive_count": 42,
+        "negative_count": 1,
+        "total_count": 43,
+        "sentiment_score": 3.6973771280495296
+      },
+      {
+        "word": "学校",
+        "positive_count": 35,
+        "negative_count": 1,
+        "total_count": 36,
+        "sentiment_score": 3.5151031778348134
+      },
+      {
+        "word": "结局",
+        "positive_count": 67,
+        "negative_count": 2,
+        "total_count": 69,
+        "sentiment_score": 3.4761269136355004
+      },
+      {
+        "word": "周到",
+        "positive_count": 61,
+        "negative_count": 2,
+        "total_count": 63,
+        "sentiment_score": 3.3823228368141827
+      },
+      {
+        "word": "成长",
+        "positive_count": 87,
+        "negative_count": 3,
+        "total_count": 90,
+        "sentiment_score": 3.333502749538555
+      },
+      {
+        "word": "贴纸",
+        "positive_count": 27,
+        "negative_count": 1,
+        "total_count": 28,
+        "sentiment_score": 3.2556766106727633
+      },
+      {
+        "word": "意外",
+        "positive_count": 25,
+        "negative_count": 1,
+        "total_count": 26,
+        "sentiment_score": 3.178745187757766
+      },
+      {
+        "word": "著作",
+        "positive_count": 25,
+        "negative_count": 1,
+        "total_count": 26,
+        "sentiment_score": 3.178745187757766
+      },
+      {
+        "word": "讲解",
+        "positive_count": 24,
+        "negative_count": 1,
+        "total_count": 25,
+        "sentiment_score": 3.1379398531014004
+      },
+      {
+        "word": "饮食",
+        "positive_count": 24,
+        "negative_count": 1,
+        "total_count": 25,
+        "sentiment_score": 3.1379398531014004
+      }
+    ],
+    "negative_words": [
+      {
+        "word": "烂",
+        "positive_count": 0,
+        "negative_count": 40,
+        "total_count": 40,
+        "sentiment_score": -8.324879835135828
+      },
+      {
+        "word": "旅馆",
+        "positive_count": 0,
+        "negative_count": 37,
+        "total_count": 37,
+        "sentiment_score": -8.24693855866475
+      },
+      {
+        "word": "恶劣",
+        "positive_count": 0,
+        "negative_count": 35,
+        "total_count": 35,
+        "sentiment_score": -8.19138414723326
+      },
+      {
+        "word": "真不知道",
+        "positive_count": 0,
+        "negative_count": 28,
+        "total_count": 28,
+        "sentiment_score": -7.968312001538703
+      },
+      {
+        "word": "致电",
+        "positive_count": 0,
+        "negative_count": 27,
+        "total_count": 27,
+        "sentiment_score": -7.931957580071209
+      },
+      {
+        "word": "暖气",
+        "positive_count": 0,
+        "negative_count": 26,
+        "total_count": 26,
+        "sentiment_score": -7.894231491727245
+      },
+      {
+        "word": "签单",
+        "positive_count": 0,
+        "negative_count": 26,
+        "total_count": 26,
+        "sentiment_score": -7.894231491727245
+      },
+      {
+        "word": "大失所望",
+        "positive_count": 0,
+        "negative_count": 25,
+        "total_count": 25,
+        "sentiment_score": -7.855026157156214
+      },
+      {
+        "word": "黑店",
+        "positive_count": 0,
+        "negative_count": 24,
+        "total_count": 24,
+        "sentiment_score": -7.814220822499847
+      },
+      {
+        "word": "于丹",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -7.680748927123595
+      },
+      {
+        "word": "加收",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -7.680748927123595
+      },
+      {
+        "word": "排行榜",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -7.680748927123595
+      },
+      {
+        "word": "收集器",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -7.680748927123595
+      },
+      {
+        "word": "答",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -7.680748927123595
+      },
+      {
+        "word": "骗",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -7.680748927123595
+      },
+      {
+        "word": "上当",
+        "positive_count": 1,
+        "negative_count": 61,
+        "total_count": 62,
+        "sentiment_score": -4.131667680589185
+      },
+      {
+        "word": "最差",
+        "positive_count": 2,
+        "negative_count": 102,
+        "total_count": 104,
+        "sentiment_score": -3.9575163519020364
+      },
+      {
+        "word": "丹",
+        "positive_count": 1,
+        "negative_count": 38,
+        "total_count": 39,
+        "sentiment_score": -3.6584791784265818
+      },
+      {
+        "word": "炒作",
+        "positive_count": 1,
+        "negative_count": 37,
+        "total_count": 38,
+        "sentiment_score": -3.6318180418234896
+      },
+      {
+        "word": "再也不会",
+        "positive_count": 1,
+        "negative_count": 31,
+        "total_count": 32,
+        "sentiment_score": -3.454939628537783
+      },
+      {
+        "word": "胡兰成",
+        "positive_count": 1,
+        "negative_count": 26,
+        "total_count": 27,
+        "sentiment_score": -3.2791109748859846
+      },
+      {
+        "word": "空洞",
+        "positive_count": 1,
+        "negative_count": 23,
+        "total_count": 24,
+        "sentiment_score": -3.1565587994727
+      },
+      {
+        "word": "不负责任",
+        "positive_count": 1,
+        "negative_count": 22,
+        "total_count": 23,
+        "sentiment_score": -3.1121267909637957
+      },
+      {
+        "word": "死机",
+        "positive_count": 1,
+        "negative_count": 22,
+        "total_count": 23,
+        "sentiment_score": -3.1121267909637957
+      },
+      {
+        "word": "请问",
+        "positive_count": 1,
+        "negative_count": 22,
+        "total_count": 23,
+        "sentiment_score": -3.1121267909637957
+      },
+      {
+        "word": "很差",
+        "positive_count": 8,
+        "negative_count": 163,
+        "total_count": 171,
+        "sentiment_score": -3.0437010138165244
+      },
+      {
+        "word": "太烂",
+        "positive_count": 1,
+        "negative_count": 20,
+        "total_count": 21,
+        "sentiment_score": -3.0168620440210674
+      },
+      {
+        "word": "曰",
+        "positive_count": 1,
+        "negative_count": 20,
+        "total_count": 21,
+        "sentiment_score": -3.0168620440210674
+      },
+      {
+        "word": "洗澡水",
+        "positive_count": 1,
+        "negative_count": 20,
+        "total_count": 21,
+        "sentiment_score": -3.0168620440210674
+      },
+      {
+        "word": "无耻",
+        "positive_count": 1,
+        "negative_count": 19,
+        "total_count": 20,
+        "sentiment_score": -2.965595051925762
+      }
+    ]
+  },
+  "Clean-Baseline": {
+    "positive_words": [
+      {
+        "word": "人类",
+        "positive_count": 42,
+        "negative_count": 0,
+        "total_count": 42,
+        "sentiment_score": 3.5184576645625842
+      },
+      {
+        "word": "命运",
+        "positive_count": 38,
+        "negative_count": 0,
+        "total_count": 38,
+        "sentiment_score": 3.4208191949986695
+      },
+      {
+        "word": "回忆",
+        "positive_count": 34,
+        "negative_count": 0,
+        "total_count": 34,
+        "sentiment_score": 3.3126056103584354
+      },
+      {
+        "word": "情感",
+        "positive_count": 34,
+        "negative_count": 0,
+        "total_count": 34,
+        "sentiment_score": 3.3126056103584354
+      },
+      {
+        "word": "结局",
+        "positive_count": 67,
+        "negative_count": 1,
+        "total_count": 68,
+        "sentiment_score": 3.283618073485183
+      },
+      {
+        "word": "惊喜",
+        "positive_count": 32,
+        "negative_count": 0,
+        "total_count": 32,
+        "sentiment_score": 3.253765110335502
+      },
+      {
+        "word": "流畅",
+        "positive_count": 60,
+        "negative_count": 1,
+        "total_count": 61,
+        "sentiment_score": 3.174984232482389
+      },
+      {
+        "word": "一流",
+        "positive_count": 29,
+        "negative_count": 0,
+        "total_count": 29,
+        "sentiment_score": 3.158454930531178
+      },
+      {
+        "word": "数学",
+        "positive_count": 29,
+        "negative_count": 0,
+        "total_count": 29,
+        "sentiment_score": 3.158454930531178
+      },
+      {
+        "word": "大方",
+        "positive_count": 28,
+        "negative_count": 0,
+        "total_count": 28,
+        "sentiment_score": 3.124553378855497
+      },
+      {
+        "word": "成长",
+        "positive_count": 86,
+        "negative_count": 2,
+        "total_count": 88,
+        "sentiment_score": 3.124553378855497
+      },
+      {
+        "word": "棒",
+        "positive_count": 26,
+        "negative_count": 0,
+        "total_count": 26,
+        "sentiment_score": 3.0530944148733514
+      },
+      {
+        "word": "往往",
+        "positive_count": 24,
+        "negative_count": 0,
+        "total_count": 24,
+        "sentiment_score": 2.9761333737372233
+      },
+      {
+        "word": "羡慕",
+        "positive_count": 24,
+        "negative_count": 0,
+        "total_count": 24,
+        "sentiment_score": 2.9761333737372233
+      },
+      {
+        "word": "著作",
+        "positive_count": 24,
+        "negative_count": 0,
+        "total_count": 24,
+        "sentiment_score": 2.9761333737372233
+      },
+      {
+        "word": "讲解",
+        "positive_count": 24,
+        "negative_count": 0,
+        "total_count": 24,
+        "sentiment_score": 2.9761333737372233
+      },
+      {
+        "word": "回味",
+        "positive_count": 22,
+        "negative_count": 0,
+        "total_count": 22,
+        "sentiment_score": 2.892751764798172
+      },
+      {
+        "word": "描写",
+        "positive_count": 44,
+        "negative_count": 1,
+        "total_count": 45,
+        "sentiment_score": 2.8707728580793965
+      },
+      {
+        "word": "伤感",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 2.8483000022273384
+      },
+      {
+        "word": "时光",
+        "positive_count": 21,
+        "negative_count": 0,
+        "total_count": 21,
+        "sentiment_score": 2.8483000022273384
+      },
+      {
+        "word": "坚强",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 2.801779986592445
+      },
+      {
+        "word": "青春",
+        "positive_count": 20,
+        "negative_count": 0,
+        "total_count": 20,
+        "sentiment_score": 2.801779986592445
+      },
+      {
+        "word": "受益匪浅",
+        "positive_count": 37,
+        "negative_count": 1,
+        "total_count": 38,
+        "sentiment_score": 2.7016965280354626
+      },
+      {
+        "word": "美",
+        "positive_count": 37,
+        "negative_count": 1,
+        "total_count": 38,
+        "sentiment_score": 2.7016965280354626
+      },
+      {
+        "word": "人们",
+        "positive_count": 52,
+        "negative_count": 2,
+        "total_count": 54,
+        "sentiment_score": 2.6289371737530356
+      },
+      {
+        "word": "学校",
+        "positive_count": 34,
+        "negative_count": 1,
+        "total_count": 35,
+        "sentiment_score": 2.61945842979849
+      },
+      {
+        "word": "很漂亮",
+        "positive_count": 114,
+        "negative_count": 6,
+        "total_count": 120,
+        "sentiment_score": 2.556279528176959
+      },
+      {
+        "word": "大师",
+        "positive_count": 30,
+        "negative_count": 1,
+        "total_count": 31,
+        "sentiment_score": 2.498097572794224
+      },
+      {
+        "word": "简洁",
+        "positive_count": 30,
+        "negative_count": 1,
+        "total_count": 31,
+        "sentiment_score": 2.498097572794224
+      },
+      {
+        "word": "美丽",
+        "positive_count": 43,
+        "negative_count": 2,
+        "total_count": 45,
+        "sentiment_score": 2.4428348941191746
+      }
+    ],
+    "negative_words": [
+      {
+        "word": "旅馆",
+        "positive_count": 0,
+        "negative_count": 32,
+        "total_count": 32,
+        "sentiment_score": -3.7392500125974575
+      },
+      {
+        "word": "恶劣",
+        "positive_count": 0,
+        "negative_count": 27,
+        "total_count": 27,
+        "sentiment_score": -3.574946961306182
+      },
+      {
+        "word": "烂",
+        "positive_count": 0,
+        "negative_count": 27,
+        "total_count": 27,
+        "sentiment_score": -3.574946961306182
+      },
+      {
+        "word": "最差",
+        "positive_count": 2,
+        "negative_count": 78,
+        "total_count": 80,
+        "sentiment_score": -3.513578014929891
+      },
+      {
+        "word": "暖气",
+        "positive_count": 0,
+        "negative_count": 22,
+        "total_count": 22,
+        "sentiment_score": -3.3782366670601274
+      },
+      {
+        "word": "黑店",
+        "positive_count": 0,
+        "negative_count": 21,
+        "total_count": 21,
+        "sentiment_score": -3.3337849044892938
+      },
+      {
+        "word": "很差",
+        "positive_count": 7,
+        "negative_count": 126,
+        "total_count": 133,
+        "sentiment_score": -3.0074879959097327
+      },
+      {
+        "word": "上当",
+        "positive_count": 1,
+        "negative_count": 28,
+        "total_count": 29,
+        "sentiment_score": -2.916891100557507
+      },
+      {
+        "word": "极差",
+        "positive_count": 3,
+        "negative_count": 48,
+        "total_count": 51,
+        "sentiment_score": -2.748268388121714
+      },
+      {
+        "word": "再也不会",
+        "positive_count": 1,
+        "negative_count": 23,
+        "total_count": 24,
+        "sentiment_score": -2.7276491009189776
+      },
+      {
+        "word": "较差",
+        "positive_count": 1,
+        "negative_count": 23,
+        "total_count": 24,
+        "sentiment_score": -2.7276491009189776
+      },
+      {
+        "word": "很脏",
+        "positive_count": 2,
+        "negative_count": 34,
+        "total_count": 36,
+        "sentiment_score": -2.6994782239522817
+      },
+      {
+        "word": "死机",
+        "positive_count": 1,
+        "negative_count": 22,
+        "total_count": 23,
+        "sentiment_score": -2.685089486500182
+      },
+      {
+        "word": "太差",
+        "positive_count": 5,
+        "negative_count": 67,
+        "total_count": 72,
+        "sentiment_score": -2.6704906870790293
+      },
+      {
+        "word": "招待所",
+        "positive_count": 6,
+        "negative_count": 78,
+        "total_count": 84,
+        "sentiment_score": -2.6662801545426866
+      },
+      {
+        "word": "糟糕",
+        "positive_count": 4,
+        "negative_count": 53,
+        "total_count": 57,
+        "sentiment_score": -2.6222885852611526
+      },
+      {
+        "word": "开门",
+        "positive_count": 2,
+        "negative_count": 31,
+        "total_count": 33,
+        "sentiment_score": -2.6098660652625956
+      },
+      {
+        "word": "床单",
+        "positive_count": 5,
+        "negative_count": 62,
+        "total_count": 67,
+        "sentiment_score": -2.5941177082944566
+      },
+      {
+        "word": "退",
+        "positive_count": 2,
+        "negative_count": 30,
+        "total_count": 32,
+        "sentiment_score": -2.5781173669480157
+      },
+      {
+        "word": "严重",
+        "positive_count": 4,
+        "negative_count": 50,
+        "total_count": 54,
+        "sentiment_score": -2.5651301714212043
+      },
+      {
+        "word": "投诉",
+        "positive_count": 7,
+        "negative_count": 73,
+        "total_count": 80,
+        "sentiment_score": -2.467366002655311
+      },
+      {
+        "word": "没法",
+        "positive_count": 4,
+        "negative_count": 41,
+        "total_count": 45,
+        "sentiment_score": -2.370974156980246
+      },
+      {
+        "word": "发霉",
+        "positive_count": 2,
+        "negative_count": 24,
+        "total_count": 26,
+        "sentiment_score": -2.3630059873310696
+      },
+      {
+        "word": "不合理",
+        "positive_count": 4,
+        "negative_count": 39,
+        "total_count": 43,
+        "sentiment_score": -2.322183992810814
+      },
+      {
+        "word": "浴巾",
+        "positive_count": 2,
+        "negative_count": 23,
+        "total_count": 25,
+        "sentiment_score": -2.322183992810814
+      },
+      {
+        "word": "插",
+        "positive_count": 2,
+        "negative_count": 22,
+        "total_count": 24,
+        "sentiment_score": -2.2796243783920183
+      },
+      {
+        "word": "刷",
+        "positive_count": 4,
+        "negative_count": 37,
+        "total_count": 41,
+        "sentiment_score": -2.2708906984232637
+      },
+      {
+        "word": "房费",
+        "positive_count": 6,
+        "negative_count": 52,
+        "total_count": 58,
+        "sentiment_score": -2.2671242156277867
+      },
+      {
+        "word": "'",
+        "positive_count": 2,
+        "negative_count": 21,
+        "total_count": 23,
+        "sentiment_score": -2.2351726158211846
+      },
+      {
+        "word": "插槽",
+        "positive_count": 2,
+        "negative_count": 21,
+        "total_count": 23,
+        "sentiment_score": -2.2351726158211846
+      }
+    ]
+  },
+  "Clean-Tuned": {
+    "positive_words": [
+      {
+        "word": "成长",
+        "positive_count": 86,
+        "negative_count": 2,
+        "total_count": 88,
+        "sentiment_score": 1.9607237660610757
+      },
+      {
+        "word": "很漂亮",
+        "positive_count": 114,
+        "negative_count": 6,
+        "total_count": 120,
+        "sentiment_score": 1.928975067746494
+      },
+      {
+        "word": "不错",
+        "positive_count": 1838,
+        "negative_count": 244,
+        "total_count": 2082,
+        "sentiment_score": 1.8658072095643323
+      },
+      {
+        "word": "《",
+        "positive_count": 422,
+        "negative_count": 50,
+        "total_count": 472,
+        "sentiment_score": 1.855363250403249
+      },
+      {
+        "word": "外观",
+        "positive_count": 328,
+        "negative_count": 37,
+        "total_count": 365,
+        "sentiment_score": 1.854180518154199
+      },
+      {
+        "word": "好书",
+        "positive_count": 119,
+        "negative_count": 8,
+        "total_count": 127,
+        "sentiment_score": 1.850722870846747
+      },
+      {
+        "word": "结局",
+        "positive_count": 67,
+        "negative_count": 1,
+        "total_count": 68,
+        "sentiment_score": 1.827192373436553
+      },
+      {
+        "word": "配置",
+        "positive_count": 339,
+        "negative_count": 42,
+        "total_count": 381,
+        "sentiment_score": 1.7851104280022394
+      },
+      {
+        "word": "感动",
+        "positive_count": 104,
+        "negative_count": 7,
+        "total_count": 111,
+        "sentiment_score": 1.7842673287195172
+      },
+      {
+        "word": "世界",
+        "positive_count": 137,
+        "negative_count": 12,
+        "total_count": 149,
+        "sentiment_score": 1.7806723578016594
+      },
+      {
+        "word": "生活",
+        "positive_count": 309,
+        "negative_count": 38,
+        "total_count": 347,
+        "sentiment_score": 1.7752723162581932
+      },
+      {
+        "word": "》",
+        "positive_count": 418,
+        "negative_count": 55,
+        "total_count": 473,
+        "sentiment_score": 1.7660181500673993
+      },
+      {
+        "word": "爱",
+        "positive_count": 232,
+        "negative_count": 27,
+        "total_count": 259,
+        "sentiment_score": 1.7593020378937023
+      },
+      {
+        "word": "爱情",
+        "positive_count": 100,
+        "negative_count": 7,
+        "total_count": 107,
+        "sentiment_score": 1.7485492461174381
+      },
+      {
+        "word": "女儿",
+        "positive_count": 164,
+        "negative_count": 17,
+        "total_count": 181,
+        "sentiment_score": 1.7445006575914395
+      },
+      {
+        "word": "流畅",
+        "positive_count": 60,
+        "negative_count": 1,
+        "total_count": 61,
+        "sentiment_score": 1.7318821936322273
+      },
+      {
+        "word": "老师",
+        "positive_count": 103,
+        "negative_count": 8,
+        "total_count": 111,
+        "sentiment_score": 1.718298285197415
+      },
+      {
+        "word": "丰富",
+        "positive_count": 107,
+        "negative_count": 9,
+        "total_count": 116,
+        "sentiment_score": 1.6990171800125555
+      },
+      {
+        "word": "漂亮",
+        "positive_count": 167,
+        "negative_count": 19,
+        "total_count": 186,
+        "sentiment_score": 1.6901361269685946
+      },
+      {
+        "word": "学习",
+        "positive_count": 142,
+        "negative_count": 15,
+        "total_count": 157,
+        "sentiment_score": 1.686286920359315
+      },
+      {
+        "word": "快乐",
+        "positive_count": 71,
+        "negative_count": 4,
+        "total_count": 75,
+        "sentiment_score": 1.6366740494384189
+      },
+      {
+        "word": "很快",
+        "positive_count": 151,
+        "negative_count": 18,
+        "total_count": 169,
+        "sentiment_score": 1.6304820791904984
+      },
+      {
+        "word": "故事",
+        "positive_count": 322,
+        "negative_count": 48,
+        "total_count": 370,
+        "sentiment_score": 1.6259741827513086
+      },
+      {
+        "word": "历史",
+        "positive_count": 135,
+        "negative_count": 16,
+        "total_count": 151,
+        "sentiment_score": 1.599919428780332
+      },
+      {
+        "word": "读完",
+        "positive_count": 89,
+        "negative_count": 8,
+        "total_count": 97,
+        "sentiment_score": 1.5860303166196648
+      },
+      {
+        "word": "宝宝",
+        "positive_count": 160,
+        "negative_count": 21,
+        "total_count": 181,
+        "sentiment_score": 1.5830934569463544
+      },
+      {
+        "word": "感谢",
+        "positive_count": 83,
+        "negative_count": 7,
+        "total_count": 90,
+        "sentiment_score": 1.5806683734782787
+      },
+      {
+        "word": "生命",
+        "positive_count": 66,
+        "negative_count": 4,
+        "total_count": 70,
+        "sentiment_score": 1.5729582350523117
+      },
+      {
+        "word": "妈妈",
+        "positive_count": 108,
+        "negative_count": 12,
+        "total_count": 120,
+        "sentiment_score": 1.5609243954885876
+      },
+      {
+        "word": "超值",
+        "positive_count": 65,
+        "negative_count": 4,
+        "total_count": 69,
+        "sentiment_score": 1.5597130083022908
+      }
+    ],
+    "negative_words": [
+      {
+        "word": "很差",
+        "positive_count": 7,
+        "negative_count": 126,
+        "total_count": 133,
+        "sentiment_score": -2.198159317298595
+      },
+      {
+        "word": "最差",
+        "positive_count": 2,
+        "negative_count": 78,
+        "total_count": 80,
+        "sentiment_score": -2.1111479403089675
+      },
+      {
+        "word": "招待所",
+        "positive_count": 6,
+        "negative_count": 78,
+        "total_count": 84,
+        "sentiment_score": -1.8234658678571858
+      },
+      {
+        "word": "太差",
+        "positive_count": 5,
+        "negative_count": 67,
+        "total_count": 72,
+        "sentiment_score": -1.7544729963702341
+      },
+      {
+        "word": "差",
+        "positive_count": 81,
+        "negative_count": 439,
+        "total_count": 520,
+        "sentiment_score": -1.7148811568441653
+      },
+      {
+        "word": "投诉",
+        "positive_count": 7,
+        "negative_count": 73,
+        "total_count": 80,
+        "sentiment_score": -1.7043450393591417
+      },
+      {
+        "word": "床单",
+        "positive_count": 5,
+        "negative_count": 62,
+        "total_count": 67,
+        "sentiment_score": -1.6873336935326062
+      },
+      {
+        "word": "你们",
+        "positive_count": 18,
+        "negative_count": 118,
+        "total_count": 136,
+        "sentiment_score": -1.638543529363174
+      },
+      {
+        "word": "糟糕",
+        "positive_count": 4,
+        "negative_count": 53,
+        "total_count": 57,
+        "sentiment_score": -1.6227951723950351
+      },
+      {
+        "word": "极差",
+        "positive_count": 3,
+        "negative_count": 48,
+        "total_count": 51,
+        "sentiment_score": -1.6142114287036442
+      },
+      {
+        "word": "根本",
+        "positive_count": 30,
+        "negative_count": 167,
+        "total_count": 197,
+        "sentiment_score": -1.6059880540786544
+      },
+      {
+        "word": "严重",
+        "positive_count": 4,
+        "negative_count": 50,
+        "total_count": 54,
+        "sentiment_score": -1.574005008225603
+      },
+      {
+        "word": "旅馆",
+        "positive_count": 0,
+        "negative_count": 32,
+        "total_count": 32,
+        "sentiment_score": -1.5538023009080817
+      },
+      {
+        "word": "毛巾",
+        "positive_count": 11,
+        "negative_count": 72,
+        "total_count": 83,
+        "sentiment_score": -1.4809145851595922
+      },
+      {
+        "word": "一股",
+        "positive_count": 8,
+        "negative_count": 60,
+        "total_count": 68,
+        "sentiment_score": -1.4768412597719536
+      },
+      {
+        "word": "房费",
+        "positive_count": 6,
+        "negative_count": 52,
+        "total_count": 58,
+        "sentiment_score": -1.4732634384240715
+      },
+      {
+        "word": "失望",
+        "positive_count": 34,
+        "negative_count": 160,
+        "total_count": 194,
+        "sentiment_score": -1.4703265787507611
+      },
+      {
+        "word": "麻烦",
+        "positive_count": 43,
+        "negative_count": 191,
+        "total_count": 234,
+        "sentiment_score": -1.4517307701257138
+      },
+      {
+        "word": "脏",
+        "positive_count": 6,
+        "negative_count": 50,
+        "total_count": 56,
+        "sentiment_score": -1.4404736156010802
+      },
+      {
+        "word": "退房",
+        "positive_count": 37,
+        "negative_count": 165,
+        "total_count": 202,
+        "sentiment_score": -1.4333561478322157
+      },
+      {
+        "word": "恶劣",
+        "positive_count": 0,
+        "negative_count": 27,
+        "total_count": 27,
+        "sentiment_score": -1.4270505952689376
+      },
+      {
+        "word": "烂",
+        "positive_count": 0,
+        "negative_count": 27,
+        "total_count": 27,
+        "sentiment_score": -1.4270505952689376
+      },
+      {
+        "word": "很脏",
+        "positive_count": 2,
+        "negative_count": 34,
+        "total_count": 36,
+        "sentiment_score": -1.418000759749022
+      },
+      {
+        "word": "没法",
+        "positive_count": 4,
+        "negative_count": 41,
+        "total_count": 45,
+        "sentiment_score": -1.4114860787278278
+      },
+      {
+        "word": "告知",
+        "positive_count": 16,
+        "negative_count": 83,
+        "total_count": 99,
+        "sentiment_score": -1.393220730750535
+      },
+      {
+        "word": "携程",
+        "positive_count": 117,
+        "negative_count": 443,
+        "total_count": 560,
+        "sentiment_score": -1.3904228146432036
+      },
+      {
+        "word": "垃圾",
+        "positive_count": 13,
+        "negative_count": 72,
+        "total_count": 85,
+        "sentiment_score": -1.389942806953865
+      },
+      {
+        "word": "不合理",
+        "positive_count": 4,
+        "negative_count": 39,
+        "total_count": 43,
+        "sentiment_score": -1.3714807441141286
+      },
+      {
+        "word": "客服",
+        "positive_count": 20,
+        "negative_count": 95,
+        "total_count": 115,
+        "sentiment_score": -1.3714807441141286
+      },
+      {
+        "word": "上当",
+        "positive_count": 1,
+        "negative_count": 28,
+        "total_count": 29,
+        "sentiment_score": -1.3584086625467755
+      }
+    ]
+  }
+}

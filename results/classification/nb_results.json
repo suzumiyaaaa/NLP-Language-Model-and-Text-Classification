@@ -1,0 +1,297 @@
+{
+  "NB-01": {
+    "experiment_id": "NB-01",
+    "description": "Original-Word（作业主实验）",
+    "feature": "tokens",
+    "train_samples": 9600,
+    "test_samples": 1200,
+    "model_statistics": {
+      "model": "Multinomial Naive Bayes",
+      "alpha": 1.0,
+      "vocabulary_size": 35091,
+      "class_counts": {
+        "1": 4799,
+        "0": 4801
+      },
+      "class_token_counts": {
+        "1": 330986,
+        "0": 321007
+      },
+      "class_prior": {
+        "0": 0.5001041666666667,
+        "1": 0.4998958333333333
+      }
+    },
+    "metrics": {
+      "samples": 1200,
+      "positive_samples": 608,
+      "negative_samples": 592,
+      "predicted_positive": 618,
+      "predicted_negative": 582,
+      "tp": 515,
+      "tn": 489,
+      "fp": 103,
+      "fn": 93,
+      "accuracy": 0.8366666666666667,
+      "precision": 0.8333333333333334,
+      "recall": 0.8470394736842105,
+      "f1": 0.8401305057096248,
+      "specificity": 0.8260135135135135,
+      "confusion_matrix": [
+        [
+          489,
+          103
+        ],
+        [
+          93,
+          515
+        ]
+      ]
+    },
+    "feature_coverage": {
+      "total_features": 80017,
+      "unknown_features": 2076,
+      "unknown_rate": 0.02594448679655573,
+      "coverage_rate": 0.9740555132034443,
+      "all_unknown_documents": 0
+    },
+    "training_seconds": 0.10082069999999999,
+    "prediction_seconds": 0.03878809999999999
+  },
+  "NB-02": {
+    "experiment_id": "NB-02",
+    "description": "Deduplicated-Word",
+    "feature": "tokens",
+    "train_samples": 8225,
+    "test_samples": 1200,
+    "model_statistics": {
+      "model": "Multinomial Naive Bayes",
+      "alpha": 1.0,
+      "vocabulary_size": 35073,
+      "class_counts": {
+        "1": 4350,
+        "0": 3875
+      },
+      "class_token_counts": {
+        "1": 305571,
+        "0": 254516
+      },
+      "class_prior": {
+        "0": 0.47112462006079026,
+        "1": 0.5288753799392097
+      }
+    },
+    "metrics": {
+      "samples": 1200,
+      "positive_samples": 608,
+      "negative_samples": 592,
+      "predicted_positive": 626,
+      "predicted_negative": 574,
+      "tp": 497,
+      "tn": 463,
+      "fp": 129,
+      "fn": 111,
+      "accuracy": 0.8,
+      "precision": 0.7939297124600639,
+      "recall": 0.8174342105263158,
+      "f1": 0.8055105348460293,
+      "specificity": 0.7820945945945946,
+      "confusion_matrix": [
+        [
+          463,
+          129
+        ],
+        [
+          111,
+          497
+        ]
+      ]
+    },
+    "feature_coverage": {
+      "total_features": 80017,
+      "unknown_features": 2079,
+      "unknown_rate": 0.025981978829498733,
+      "coverage_rate": 0.9740180211705013,
+      "all_unknown_documents": 0
+    },
+    "training_seconds": 0.15800770000000008,
+    "prediction_seconds": 0.07565270000000002
+  },
+  "NB-03": {
+    "experiment_id": "NB-03",
+    "description": "Clean-Word",
+    "feature": "tokens",
+    "train_samples": 7566,
+    "test_samples": 1200,
+    "model_statistics": {
+      "model": "Multinomial Naive Bayes",
+      "alpha": 1.0,
+      "vocabulary_size": 33608,
+      "class_counts": {
+        "1": 4147,
+        "0": 3419
+      },
+      "class_token_counts": {
+        "1": 293266,
+        "0": 222816
+      },
+      "class_prior": {
+        "0": 0.4518900343642612,
+        "1": 0.5481099656357389
+      }
+    },
+    "metrics": {
+      "samples": 1200,
+      "positive_samples": 608,
+      "negative_samples": 592,
+      "predicted_positive": 644,
+      "predicted_negative": 556,
+      "tp": 471,
+      "tn": 419,
+      "fp": 173,
+      "fn": 137,
+      "accuracy": 0.7416666666666667,
+      "precision": 0.7313664596273292,
+      "recall": 0.774671052631579,
+      "f1": 0.7523961661341851,
+      "specificity": 0.7077702702702703,
+      "confusion_matrix": [
+        [
+          419,
+          173
+        ],
+        [
+          137,
+          471
+        ]
+      ]
+    },
+    "feature_coverage": {
+      "total_features": 80017,
+      "unknown_features": 2996,
+      "unknown_rate": 0.03744204356574228,
+      "coverage_rate": 0.9625579564342577,
+      "all_unknown_documents": 0
+    },
+    "training_seconds": 0.11604949999999992,
+    "prediction_seconds": 0.038481999999999905
+  },
+  "NB-04": {
+    "experiment_id": "NB-04",
+    "description": "Original-Char",
+    "feature": "characters",
+    "train_samples": 9600,
+    "test_samples": 1200,
+    "model_statistics": {
+      "model": "Multinomial Naive Bayes",
+      "alpha": 1.0,
+      "vocabulary_size": 4248,
+      "class_counts": {
+        "1": 4799,
+        "0": 4801
+      },
+      "class_token_counts": {
+        "1": 525344,
+        "0": 507242
+      },
+      "class_prior": {
+        "0": 0.5001041666666667,
+        "1": 0.4998958333333333
+      }
+    },
+    "metrics": {
+      "samples": 1200,
+      "positive_samples": 608,
+      "negative_samples": 592,
+      "predicted_positive": 630,
+      "predicted_negative": 570,
+      "tp": 461,
+      "tn": 423,
+      "fp": 169,
+      "fn": 147,
+      "accuracy": 0.7366666666666667,
+      "precision": 0.7317460317460317,
+      "recall": 0.7582236842105263,
+      "f1": 0.7447495961227787,
+      "specificity": 0.714527027027027,
+      "confusion_matrix": [
+        [
+          423,
+          169
+        ],
+        [
+          147,
+          461
+        ]
+      ]
+    },
+    "feature_coverage": {
+      "total_features": 127040,
+      "unknown_features": 74,
+      "unknown_rate": 0.0005824937027707808,
+      "coverage_rate": 0.9994175062972293,
+      "all_unknown_documents": 0
+    },
+    "training_seconds": 0.08481490000000003,
+    "prediction_seconds": 0.04741240000000002
+  },
+  "NB-05": {
+    "experiment_id": "NB-05",
+    "description": "Clean-Char",
+    "feature": "characters",
+    "train_samples": 7566,
+    "test_samples": 1200,
+    "model_statistics": {
+      "model": "Multinomial Naive Bayes",
+      "alpha": 1.0,
+      "vocabulary_size": 4182,
+      "class_counts": {
+        "1": 4147,
+        "0": 3419
+      },
+      "class_token_counts": {
+        "1": 464865,
+        "0": 353627
+      },
+      "class_prior": {
+        "0": 0.4518900343642612,
+        "1": 0.5481099656357389
+      }
+    },
+    "metrics": {
+      "samples": 1200,
+      "positive_samples": 608,
+      "negative_samples": 592,
+      "predicted_positive": 580,
+      "predicted_negative": 620,
+      "tp": 392,
+      "tn": 404,
+      "fp": 188,
+      "fn": 216,
+      "accuracy": 0.6633333333333333,
+      "precision": 0.6758620689655173,
+      "recall": 0.6447368421052632,
+      "f1": 0.6599326599326599,
+      "specificity": 0.6824324324324325,
+      "confusion_matrix": [
+        [
+          404,
+          188
+        ],
+        [
+          216,
+          392
+        ]
+      ]
+    },
+    "feature_coverage": {
+      "total_features": 127040,
+      "unknown_features": 125,
+      "unknown_rate": 0.000983942065491184,
+      "coverage_rate": 0.9990160579345088,
+      "all_unknown_documents": 0
+    },
+    "training_seconds": 0.07552350000000008,
+    "prediction_seconds": 0.04847509999999988
+  }
+}

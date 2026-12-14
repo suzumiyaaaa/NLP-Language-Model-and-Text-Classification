@@ -1,0 +1,178 @@
+[
+  {
+    "experiment": "Original-Word",
+    "alpha": 0.001,
+    "dev_accuracy": 0.8533333333333334,
+    "dev_precision": 0.8664323374340949,
+    "dev_recall": 0.8313659359190556,
+    "dev_f1": 0.8485370051635112
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 0.005,
+    "dev_accuracy": 0.8575,
+    "dev_precision": 0.874113475177305,
+    "dev_recall": 0.8313659359190556,
+    "dev_f1": 0.8522039757994815
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 0.01,
+    "dev_accuracy": 0.8575,
+    "dev_precision": 0.872791519434629,
+    "dev_recall": 0.8330522765598651,
+    "dev_f1": 0.8524590163934427
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 0.05,
+    "dev_accuracy": 0.8533333333333334,
+    "dev_precision": 0.8690265486725663,
+    "dev_recall": 0.8279932546374368,
+    "dev_f1": 0.8480138169257341
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 0.1,
+    "dev_accuracy": 0.8525,
+    "dev_precision": 0.8661971830985915,
+    "dev_recall": 0.8296795952782462,
+    "dev_f1": 0.8475452196382428
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 0.2,
+    "dev_accuracy": 0.8466666666666667,
+    "dev_precision": 0.8606701940035273,
+    "dev_recall": 0.8229342327150084,
+    "dev_f1": 0.8413793103448276
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 0.5,
+    "dev_accuracy": 0.8441666666666666,
+    "dev_precision": 0.8586572438162544,
+    "dev_recall": 0.8195615514333895,
+    "dev_f1": 0.8386540120793788
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 1.0,
+    "dev_accuracy": 0.8366666666666667,
+    "dev_precision": 0.8513274336283185,
+    "dev_recall": 0.8111298482293423,
+    "dev_f1": 0.8307426597582038
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 2.0,
+    "dev_accuracy": 0.825,
+    "dev_precision": 0.8389380530973451,
+    "dev_recall": 0.7993254637436762,
+    "dev_f1": 0.8186528497409327
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 5.0,
+    "dev_accuracy": 0.8175,
+    "dev_precision": 0.8246527777777778,
+    "dev_recall": 0.8010118043844857,
+    "dev_f1": 0.8126603934987169
+  },
+  {
+    "experiment": "Original-Word",
+    "alpha": 10.0,
+    "dev_accuracy": 0.8083333333333333,
+    "dev_precision": 0.806070826306914,
+    "dev_recall": 0.806070826306914,
+    "dev_f1": 0.8060708263069138
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 0.001,
+    "dev_accuracy": 0.7541666666666667,
+    "dev_precision": 0.7475083056478405,
+    "dev_recall": 0.7588532883642496,
+    "dev_f1": 0.7531380753138075
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 0.005,
+    "dev_accuracy": 0.7541666666666667,
+    "dev_precision": 0.7516891891891891,
+    "dev_recall": 0.7504215851602024,
+    "dev_f1": 0.751054852320675
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 0.01,
+    "dev_accuracy": 0.7541666666666667,
+    "dev_precision": 0.7516891891891891,
+    "dev_recall": 0.7504215851602024,
+    "dev_f1": 0.751054852320675
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 0.05,
+    "dev_accuracy": 0.7483333333333333,
+    "dev_precision": 0.7512953367875648,
+    "dev_recall": 0.7335581787521079,
+    "dev_f1": 0.742320819112628
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 0.1,
+    "dev_accuracy": 0.7425,
+    "dev_precision": 0.745674740484429,
+    "dev_recall": 0.7268128161888702,
+    "dev_f1": 0.7361229718189582
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 0.2,
+    "dev_accuracy": 0.7466666666666667,
+    "dev_precision": 0.7513043478260869,
+    "dev_recall": 0.7284991568296796,
+    "dev_f1": 0.7397260273972602
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 0.5,
+    "dev_accuracy": 0.745,
+    "dev_precision": 0.7487001733102253,
+    "dev_recall": 0.7284991568296796,
+    "dev_f1": 0.7384615384615385
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 1.0,
+    "dev_accuracy": 0.7433333333333333,
+    "dev_precision": 0.7411167512690355,
+    "dev_recall": 0.7386172006745363,
+    "dev_f1": 0.7398648648648648
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 2.0,
+    "dev_accuracy": 0.7408333333333333,
+    "dev_precision": 0.7303921568627451,
+    "dev_recall": 0.7537942664418212,
+    "dev_f1": 0.7419087136929461
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 5.0,
+    "dev_accuracy": 0.7525,
+    "dev_precision": 0.717008797653959,
+    "dev_recall": 0.8246205733558178,
+    "dev_f1": 0.7670588235294118
+  },
+  {
+    "experiment": "Clean-Word",
+    "alpha": 10.0,
+    "dev_accuracy": 0.7358333333333333,
+    "dev_precision": 0.6782945736434108,
+    "dev_recall": 0.8853288364249579,
+    "dev_f1": 0.7681053401609363
+  }
+]

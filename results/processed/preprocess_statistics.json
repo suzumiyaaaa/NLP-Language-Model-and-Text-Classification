@@ -1,0 +1,444 @@
+{
+  "train_original": {
+    "samples": 9600,
+    "positive": 4799,
+    "negative": 4801,
+    "unique_texts": 8249,
+    "duplicate_samples": 1351,
+    "total_tokens": 651993,
+    "unique_tokens": 35091,
+    "min_tokens": 2,
+    "max_tokens": 1280,
+    "mean_tokens": 67.9159375
+  },
+  "train_deduplicated": {
+    "samples": 8225,
+    "positive": 4350,
+    "negative": 3875,
+    "unique_texts": 8225,
+    "duplicate_samples": 0,
+    "total_tokens": 560087,
+    "unique_tokens": 35073,
+    "min_tokens": 2,
+    "max_tokens": 1280,
+    "mean_tokens": 68.0956838905775
+  },
+  "train_clean": {
+    "samples": 7566,
+    "positive": 4147,
+    "negative": 3419,
+    "unique_texts": 7566,
+    "duplicate_samples": 0,
+    "total_tokens": 516082,
+    "unique_tokens": 33608,
+    "min_tokens": 2,
+    "max_tokens": 913,
+    "mean_tokens": 68.21067935500925
+  },
+  "dev": {
+    "samples": 1200,
+    "positive": 593,
+    "negative": 607,
+    "unique_texts": 1178,
+    "duplicate_samples": 22,
+    "total_tokens": 80718,
+    "unique_tokens": 11211,
+    "min_tokens": 7,
+    "max_tokens": 583,
+    "mean_tokens": 67.265
+  },
+  "test": {
+    "samples": 1200,
+    "positive": 608,
+    "negative": 592,
+    "unique_texts": 1178,
+    "duplicate_samples": 22,
+    "total_tokens": 80017,
+    "unique_tokens": 11142,
+    "min_tokens": 11,
+    "max_tokens": 1280,
+    "mean_tokens": 66.68083333333334
+  },
+  "deduplication": {
+    "original_samples": 9600,
+    "conflicting_texts": 24,
+    "removed_conflicting_samples": 57,
+    "removed_duplicate_samples": 1318,
+    "remaining_samples": 8225
+  },
+  "cross_split_overlap": {
+    "before": 8225,
+    "removed_cross_split_samples": 659,
+    "remaining_samples": 7566,
+    "remaining_train_dev_overlap": 0,
+    "remaining_train_test_overlap": 0
+  },
+  "vocabulary_coverage": {
+    "vocabulary_original": {
+      "total_tokens": 80017,
+      "oov_tokens": 2076,
+      "oov_types": 1885,
+      "oov_rate": 0.02594448679655573,
+      "coverage_rate": 0.9740555132034443,
+      "top_oov": [
+        [
+          "白蛇",
+          5
+        ],
+        [
+          "脚本",
+          5
+        ],
+        [
+          "警方",
+          4
+        ],
+        [
+          "内脏",
+          4
+        ],
+        [
+          "脂肪",
+          4
+        ],
+        [
+          "感悟到",
+          3
+        ],
+        [
+          "西夏",
+          3
+        ],
+        [
+          "三人房",
+          3
+        ],
+        [
+          "太迟",
+          3
+        ],
+        [
+          "一便",
+          3
+        ],
+        [
+          "百家争鸣",
+          3
+        ],
+        [
+          "资本论",
+          3
+        ],
+        [
+          "马赛克",
+          3
+        ],
+        [
+          "捅",
+          3
+        ],
+        [
+          "三环",
+          3
+        ],
+        [
+          "省点",
+          3
+        ],
+        [
+          "输给",
+          3
+        ],
+        [
+          "漫画版",
+          3
+        ],
+        [
+          "南明",
+          3
+        ],
+        [
+          "贾平凹",
+          3
+        ]
+      ]
+    },
+    "vocabulary_deduplicated": {
+      "total_tokens": 80017,
+      "oov_tokens": 2079,
+      "oov_types": 1887,
+      "oov_rate": 0.025981978829498733,
+      "coverage_rate": 0.9740180211705013,
+      "top_oov": [
+        [
+          "白蛇",
+          5
+        ],
+        [
+          "脚本",
+          5
+        ],
+        [
+          "警方",
+          4
+        ],
+        [
+          "内脏",
+          4
+        ],
+        [
+          "脂肪",
+          4
+        ],
+        [
+          "感悟到",
+          3
+        ],
+        [
+          "西夏",
+          3
+        ],
+        [
+          "三人房",
+          3
+        ],
+        [
+          "太迟",
+          3
+        ],
+        [
+          "一便",
+          3
+        ],
+        [
+          "百家争鸣",
+          3
+        ],
+        [
+          "资本论",
+          3
+        ],
+        [
+          "马赛克",
+          3
+        ],
+        [
+          "捅",
+          3
+        ],
+        [
+          "三环",
+          3
+        ],
+        [
+          "省点",
+          3
+        ],
+        [
+          "输给",
+          3
+        ],
+        [
+          "漫画版",
+          3
+        ],
+        [
+          "南明",
+          3
+        ],
+        [
+          "贾平凹",
+          3
+        ]
+      ]
+    },
+    "vocabulary_clean": {
+      "total_tokens": 80017,
+      "oov_tokens": 2996,
+      "oov_types": 2711,
+      "oov_rate": 0.03744204356574228,
+      "coverage_rate": 0.9625579564342577,
+      "top_oov": [
+        [
+          "油墨",
+          5
+        ],
+        [
+          "白蛇",
+          5
+        ],
+        [
+          "脚本",
+          5
+        ],
+        [
+          "警方",
+          4
+        ],
+        [
+          "内脏",
+          4
+        ],
+        [
+          "脂肪",
+          4
+        ],
+        [
+          "张子静",
+          3
+        ],
+        [
+          "全价",
+          3
+        ],
+        [
+          "韩",
+          3
+        ],
+        [
+          "一串",
+          3
+        ],
+        [
+          "二人",
+          3
+        ],
+        [
+          "贈券",
+          3
+        ],
+        [
+          "感悟到",
+          3
+        ],
+        [
+          "西夏",
+          3
+        ],
+        [
+          "二十岁",
+          3
+        ],
+        [
+          "三人房",
+          3
+        ],
+        [
+          "太迟",
+          3
+        ],
+        [
+          "一便",
+          3
+        ],
+        [
+          "拍手",
+          3
+        ],
+        [
+          "百家争鸣",
+          3
+        ]
+      ]
+    },
+    "provided_vocabulary": {
+      "total_tokens": 80017,
+      "oov_tokens": 2076,
+      "oov_types": 1885,
+      "oov_rate": 0.02594448679655573,
+      "coverage_rate": 0.9740555132034443,
+      "top_oov": [
+        [
+          "白蛇",
+          5
+        ],
+        [
+          "脚本",
+          5
+        ],
+        [
+          "警方",
+          4
+        ],
+        [
+          "内脏",
+          4
+        ],
+        [
+          "脂肪",
+          4
+        ],
+        [
+          "感悟到",
+          3
+        ],
+        [
+          "西夏",
+          3
+        ],
+        [
+          "三人房",
+          3
+        ],
+        [
+          "太迟",
+          3
+        ],
+        [
+          "一便",
+          3
+        ],
+        [
+          "百家争鸣",
+          3
+        ],
+        [
+          "资本论",
+          3
+        ],
+        [
+          "马赛克",
+          3
+        ],
+        [
+          "捅",
+          3
+        ],
+        [
+          "三环",
+          3
+        ],
+        [
+          "省点",
+          3
+        ],
+        [
+          "输给",
+          3
+        ],
+        [
+          "漫画版",
+          3
+        ],
+        [
+          "南明",
+          3
+        ],
+        [
+          "贾平凹",
+          3
+        ]
+      ]
+    }
+  },
+  "provided_vocabulary_size": 35091,
+  "preprocessing_config": {
+    "unicode_normalization": "NFC",
+    "normalize_whitespace": true,
+    "remove_punctuation": false,
+    "remove_stopwords": false,
+    "segmentation": "jieba",
+    "jieba_version": "0.42.1",
+    "hmm": true
+  }
+}

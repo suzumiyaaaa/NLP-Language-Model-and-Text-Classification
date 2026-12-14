@@ -1,0 +1,200 @@
+[
+  {
+    "model": "Unigram",
+    "k": 0.0001,
+    "dev_perplexity": 1502.3045913727524,
+    "dev_cross_entropy_bits": 10.552961632742381,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.0629983999999999
+  },
+  {
+    "model": "Unigram",
+    "k": 0.0005,
+    "dev_perplexity": 1434.723156305708,
+    "dev_cross_entropy_bits": 10.486556666471397,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.06486579999999997
+  },
+  {
+    "model": "Unigram",
+    "k": 0.001,
+    "dev_perplexity": 1406.5672020702782,
+    "dev_cross_entropy_bits": 10.457962767124464,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.07417830000000003
+  },
+  {
+    "model": "Unigram",
+    "k": 0.005,
+    "dev_perplexity": 1343.3455800022898,
+    "dev_cross_entropy_bits": 10.391614775146804,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.061193900000000134
+  },
+  {
+    "model": "Unigram",
+    "k": 0.01,
+    "dev_perplexity": 1317.0485264604738,
+    "dev_cross_entropy_bits": 10.363092787123733,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.05803939999999996
+  },
+  {
+    "model": "Unigram",
+    "k": 0.05,
+    "dev_perplexity": 1258.3756816236069,
+    "dev_cross_entropy_bits": 10.297346980410694,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.061383500000000035
+  },
+  {
+    "model": "Unigram",
+    "k": 0.1,
+    "dev_perplexity": 1234.4401172930334,
+    "dev_cross_entropy_bits": 10.26964113768406,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.05944349999999998
+  },
+  {
+    "model": "Unigram",
+    "k": 0.2,
+    "dev_perplexity": 1211.8727080216966,
+    "dev_cross_entropy_bits": 10.243022454471115,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.06069799999999992
+  },
+  {
+    "model": "Unigram",
+    "k": 0.5,
+    "dev_perplexity": 1186.3970800895993,
+    "dev_cross_entropy_bits": 10.212371236871517,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.06132320000000013
+  },
+  {
+    "model": "Unigram",
+    "k": 1.0,
+    "dev_perplexity": 1174.9496594501254,
+    "dev_cross_entropy_bits": 10.198383230714095,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.06952069999999999
+  },
+  {
+    "model": "Unigram",
+    "k": 2.0,
+    "dev_perplexity": 1179.6564628239387,
+    "dev_cross_entropy_bits": 10.204151066673019,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.0647129999999998
+  },
+  {
+    "model": "Bigram",
+    "k": 0.0001,
+    "dev_perplexity": 894.8005695070289,
+    "dev_cross_entropy_bits": 9.805422364393376,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.12186380000000008
+  },
+  {
+    "model": "Bigram",
+    "k": 0.0005,
+    "dev_perplexity": 728.9408796254141,
+    "dev_cross_entropy_bits": 9.50965800003346,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.11157649999999997
+  },
+  {
+    "model": "Bigram",
+    "k": 0.001,
+    "dev_perplexity": 697.9547349624114,
+    "dev_cross_entropy_bits": 9.446989664944889,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.11025300000000016
+  },
+  {
+    "model": "Bigram",
+    "k": 0.005,
+    "dev_perplexity": 729.932493521193,
+    "dev_cross_entropy_bits": 9.511619234910405,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.10352150000000027
+  },
+  {
+    "model": "Bigram",
+    "k": 0.01,
+    "dev_perplexity": 802.4314925604601,
+    "dev_cross_entropy_bits": 9.648234417446186,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.10402889999999987
+  },
+  {
+    "model": "Bigram",
+    "k": 0.05,
+    "dev_perplexity": 1214.949933693418,
+    "dev_cross_entropy_bits": 10.246681148369312,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.09999619999999965
+  },
+  {
+    "model": "Bigram",
+    "k": 0.1,
+    "dev_perplexity": 1573.5430203779804,
+    "dev_cross_entropy_bits": 10.619800906855803,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.0980745999999999
+  },
+  {
+    "model": "Bigram",
+    "k": 0.2,
+    "dev_perplexity": 2120.1908873788047,
+    "dev_cross_entropy_bits": 11.049978445619047,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.10210819999999998
+  },
+  {
+    "model": "Bigram",
+    "k": 0.5,
+    "dev_perplexity": 3281.7644842246973,
+    "dev_cross_entropy_bits": 11.680255992242278,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.10115830000000026
+  },
+  {
+    "model": "Bigram",
+    "k": 1.0,
+    "dev_perplexity": 4635.194675509301,
+    "dev_cross_entropy_bits": 12.178414217146948,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.09522870000000028
+  },
+  {
+    "model": "Bigram",
+    "k": 2.0,
+    "dev_perplexity": 6521.013820163234,
+    "dev_cross_entropy_bits": 12.670880561943344,
+    "dev_unknown_rate": 0.02902698282910875,
+    "dev_predicted_tokens": 81918,
+    "evaluation_seconds": 0.10133990000000015
+  }
+]
